@@ -431,3 +431,5 @@ deploy/.env
 .copilot-tracking/*
 
 docs/projects/*
+
+graphify-out/*
